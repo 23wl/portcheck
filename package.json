@@ -1,0 +1,13 @@
+{
+  "name": "portcheck",
+  "version": "1.0.0",
+  "description": "Check if a TCP port is in use and show the process using it.",
+  "type": "module",
+  "bin": { "portcheck": "./bin/portcheck.js" },
+  "main": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["port","network","cli"],
+  "author": "23wl",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
